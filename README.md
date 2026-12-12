@@ -33,8 +33,7 @@ python3 new_release_feed.py --date 2026-12-05
 
 A run takes about 20 minutes: MusicBrainz allows one request a second, and each artist is one request.
 
-Needs the Last.fm API key in `~/.config/lastfm/api_key`. ListenBrainz isn't used: its API answers scripts
+Needs the Last.fm API key in the `LASTFM_API_KEY` environment variable (used by GitHub Actions via repository secrets) or in `~/.config/lastfm/api_key` when run locally. ListenBrainz isn't used: its API answers scripts
 with a browser check.
 
-`run_weekly.sh` rebuilds the feed and, if this folder is a git repo with an `origin` remote, commits and
-pushes `docs/` for GitHub Pages. `com.mikeharris.new-release-feed.plist` runs it every Friday at 20:00.
+`.github/workflows/weekly-feed.yml` runs automatically on GitHub Actions every Friday at 20:00 UTC (and can also be triggered manually via **Actions › Weekly New Release Feed › Run workflow**), committing updated `docs/` and `state/` files back to `main`. `run_weekly.sh` and `com.mikeharris.new-release-feed.plist` remain available for optional local runs.

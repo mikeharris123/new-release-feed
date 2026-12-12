@@ -16,6 +16,7 @@ import datetime as dt
 import html
 import json
 import math
+import os
 import re
 import sys
 import time
@@ -78,7 +79,8 @@ def musicbrainz(path, **params):
 
 
 def lastfm(method, **params):
-    params.update(method=method, api_key=LASTFM_KEY_FILE.read_text().strip(), format="json")
+    api_key = os.environ.get("LASTFM_API_KEY") or LASTFM_KEY_FILE.read_text().strip()
+    params.update(method=method, api_key=api_key, format="json")
     # Key goes in the POST body, not the URL.
     return http_json("https://ws.audioscrobbler.com/2.0/", urllib.parse.urlencode(params).encode())
 
