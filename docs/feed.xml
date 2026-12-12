@@ -5,7 +5,18 @@
   <link>https://musicbrainz.org/</link>
   <description>Albums and EPs released each week by artists you play on Last.fm, or artists similar to them.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:24:12 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 20:07:02 +0000</lastBuildDate>
+  <item>
+   <title>Prince – 3121 (Expanded Edition)</title>
+   <link>https://musicbrainz.org/release-group/85a94fb7-073e-47b7-bec6-165991f00202</link>
+   <guid isPermaLink="false">85a94fb7-073e-47b7-bec6-165991f00202</guid>
+   <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+   <category>Your artist</category>
+   <category>Album</category>
+   <description><![CDATA[<p><b>Prince – 3121 (Expanded Edition)</b> (Album, released 2026-12-11)</p><p>You&#x27;ve played Prince 723 times (134 in the last 12 months).</p><p>MusicBrainz release group: 85a94fb7-073e-47b7-bec6-165991f00202<br>MusicBrainz artist: 070d193a-845c-479f-980e-bef15710653e</p>]]></description>
+   <mb:releaseGroupId>85a94fb7-073e-47b7-bec6-165991f00202</mb:releaseGroupId>
+   <mb:artistId>070d193a-845c-479f-980e-bef15710653e</mb:artistId>
+  </item>
   <item>
    <title>Ozzy Osbourne &amp; Black Sabbath – Back to the Beginning</title>
    <link>https://musicbrainz.org/release-group/37192aa8-06b7-4f88-a651-91be154c475d</link>
@@ -16,6 +27,39 @@
    <description><![CDATA[<p><b>Ozzy Osbourne &amp; Black Sabbath – Back to the Beginning</b> (Album + Live, released 2026-12-11)</p><p>You&#x27;ve played Ozzy Osbourne 748 times (66 in the last 12 months).</p><p>MusicBrainz release group: 37192aa8-06b7-4f88-a651-91be154c475d<br>MusicBrainz artist: 8aa5b65a-5b3c-4029-92bf-47a544356934</p>]]></description>
    <mb:releaseGroupId>37192aa8-06b7-4f88-a651-91be154c475d</mb:releaseGroupId>
    <mb:artistId>8aa5b65a-5b3c-4029-92bf-47a544356934</mb:artistId>
+  </item>
+  <item>
+   <title>Blutengel – Blut und Gold</title>
+   <link>https://musicbrainz.org/release-group/1fece42c-1e19-44e9-a9a4-01e1d7eb3e21</link>
+   <guid isPermaLink="false">1fece42c-1e19-44e9-a9a4-01e1d7eb3e21</guid>
+   <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+   <category>Similar artist</category>
+   <category>EP</category>
+   <description><![CDATA[<p><b>Blutengel – Blut und Gold</b> (EP, released 2026-12-11)</p><p>Similar to Mono Inc., which you play a lot.</p><p>MusicBrainz release group: 1fece42c-1e19-44e9-a9a4-01e1d7eb3e21<br>MusicBrainz artist: 337e30b6-3dbe-44f2-a3fd-84a80abdb5a1</p>]]></description>
+   <mb:releaseGroupId>1fece42c-1e19-44e9-a9a4-01e1d7eb3e21</mb:releaseGroupId>
+   <mb:artistId>337e30b6-3dbe-44f2-a3fd-84a80abdb5a1</mb:artistId>
+  </item>
+  <item>
+   <title>Idlewild – Live at Leith Theatre</title>
+   <link>https://musicbrainz.org/release-group/400c5d3a-4613-4b1c-ab87-c8638ddcfae9</link>
+   <guid isPermaLink="false">400c5d3a-4613-4b1c-ab87-c8638ddcfae9</guid>
+   <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+   <category>Similar artist</category>
+   <category>EP + Live</category>
+   <description><![CDATA[<p><b>Idlewild – Live at Leith Theatre</b> (EP + Live, released 2026-12-11)</p><p>Similar to R.E.M., which you play a lot.</p><p>MusicBrainz release group: 400c5d3a-4613-4b1c-ab87-c8638ddcfae9<br>MusicBrainz artist: 64d62f45-e001-40a1-a055-c3545fcc14de</p>]]></description>
+   <mb:releaseGroupId>400c5d3a-4613-4b1c-ab87-c8638ddcfae9</mb:releaseGroupId>
+   <mb:artistId>64d62f45-e001-40a1-a055-c3545fcc14de</mb:artistId>
+  </item>
+  <item>
+   <title>Idlewild – Live at Leith Theatre</title>
+   <link>https://musicbrainz.org/release-group/8dc33d3e-d5ba-4ee5-8089-ce94b99933e5</link>
+   <guid isPermaLink="false">8dc33d3e-d5ba-4ee5-8089-ce94b99933e5</guid>
+   <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+   <category>Similar artist</category>
+   <category>EP + Live</category>
+   <description><![CDATA[<p><b>Idlewild – Live at Leith Theatre</b> (EP + Live, released 2026-12-11)</p><p>Similar to R.E.M., which you play a lot.</p><p>MusicBrainz release group: 8dc33d3e-d5ba-4ee5-8089-ce94b99933e5<br>MusicBrainz artist: 64d62f45-e001-40a1-a055-c3545fcc14de</p>]]></description>
+   <mb:releaseGroupId>8dc33d3e-d5ba-4ee5-8089-ce94b99933e5</mb:releaseGroupId>
+   <mb:artistId>64d62f45-e001-40a1-a055-c3545fcc14de</mb:artistId>
   </item>
   <item>
    <title>Nightwish – The Greatest 30 Years on Earth</title>
@@ -106,6 +150,17 @@
    <mb:artistId>17216b16-e706-4082-b0ba-e409a3097844</mb:artistId>
   </item>
   <item>
+   <title>Enemy Inside – Monster</title>
+   <link>https://musicbrainz.org/release-group/27351c08-0323-489a-ae75-b3b89fac7950</link>
+   <guid isPermaLink="false">27351c08-0323-489a-ae75-b3b89fac7950</guid>
+   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+   <category>Your artist</category>
+   <category>EP</category>
+   <description><![CDATA[<p><b>Enemy Inside – Monster</b> (EP, released 2026-12-04)</p><p>You&#x27;ve played Enemy Inside 206 times (56 in the last 12 months).</p><p>MusicBrainz release group: 27351c08-0323-489a-ae75-b3b89fac7950<br>MusicBrainz artist: 4a52bf10-cd01-464d-9040-35f2da35eb87</p>]]></description>
+   <mb:releaseGroupId>27351c08-0323-489a-ae75-b3b89fac7950</mb:releaseGroupId>
+   <mb:artistId>4a52bf10-cd01-464d-9040-35f2da35eb87</mb:artistId>
+  </item>
+  <item>
    <title>STARSET – r e v e l a t 1 0 n s</title>
    <link>https://musicbrainz.org/release-group/2947088e-7d80-46db-92eb-ce0ba718e266</link>
    <guid isPermaLink="false">2947088e-7d80-46db-92eb-ce0ba718e266</guid>
@@ -137,6 +192,17 @@
    <description><![CDATA[<p><b>Parkway Drive – HOME (Live at the Sydney Opera House)</b> (Album + Live, released 2026-12-04)</p><p>Similar to Atreyu, which you play a lot.</p><p>MusicBrainz release group: 7dcd8b84-ed50-4639-80a4-702c409b1eda<br>MusicBrainz artist: a436dd02-0549-4c91-b608-df451217fdeb</p>]]></description>
    <mb:releaseGroupId>7dcd8b84-ed50-4639-80a4-702c409b1eda</mb:releaseGroupId>
    <mb:artistId>a436dd02-0549-4c91-b608-df451217fdeb</mb:artistId>
+  </item>
+  <item>
+   <title>Pink Floyd – Live From the Memorial Coliseum, Portland, OR (May 12, 1977)</title>
+   <link>https://musicbrainz.org/release-group/e88cdb2b-f483-4b63-adab-2d3a60a4e4d4</link>
+   <guid isPermaLink="false">e88cdb2b-f483-4b63-adab-2d3a60a4e4d4</guid>
+   <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+   <category>Your artist</category>
+   <category>Album + Live</category>
+   <description><![CDATA[<p><b>Pink Floyd – Live From the Memorial Coliseum, Portland, OR (May 12, 1977)</b> (Album + Live, released 2026-12-02)</p><p>You&#x27;ve played Pink Floyd 2,028 times (403 in the last 12 months).</p><p>MusicBrainz release group: e88cdb2b-f483-4b63-adab-2d3a60a4e4d4<br>MusicBrainz artist: 83d91898-7763-47d7-b03b-b92132375c47</p>]]></description>
+   <mb:releaseGroupId>e88cdb2b-f483-4b63-adab-2d3a60a4e4d4</mb:releaseGroupId>
+   <mb:artistId>83d91898-7763-47d7-b03b-b92132375c47</mb:artistId>
   </item>
  </channel>
 </rss>
