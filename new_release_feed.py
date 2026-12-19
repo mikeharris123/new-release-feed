@@ -14,6 +14,7 @@ Standard library only. Run weekly (Friday); see README.md.
 import argparse
 import datetime as dt
 import html
+import http.client
 import json
 import math
 import os
@@ -21,6 +22,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from email.utils import format_datetime
@@ -28,7 +30,8 @@ from pathlib import Path
 
 LASTFM_USER = "mikeharris123"
 LASTFM_KEY_FILE = Path.home() / ".config" / "lastfm" / "api_key"
-USER_AGENT = "new-release-feed/1.0 (personal weekly feed; Last.fm user mikeharris123)"
+USER_AGENT = "new-release-feed/1.1 ( https://github.com/mikeharris123/new-release-feed )"
+MB_BATCH_SIZE = 25
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
@@ -63,7 +66,12 @@ def http_json(url, data=None):
         except urllib.error.HTTPError as e:
             # MusicBrainz answers 503 when it is busy or we are too quick: back off and retry.
             if e.code in (429, 500, 502, 503, 504) and attempt < 7:
-                time.sleep(5 * (attempt + 1))
+                time.sleep(min(30, 3 * (attempt + 1)))
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, http.client.HTTPException, OSError):
+            if attempt < 7:
+                time.sleep(min(30, 3 * (attempt + 1)))
                 continue
             raise
 
@@ -206,27 +214,36 @@ def artist_mbid(name, cache):
     return hit
 
 
-def releases_by(mbid):
+def releases_for_batch(mbids, start, end):
+    """Query MusicBrainz release-group search for a batch of artist MBIDs in [start, end]."""
+    arid_clause = " OR ".join(f"arid:{m}" for m in mbids)
+    query = (
+        f"({arid_clause}) AND firstreleasedate:[{start.isoformat()} TO {end.isoformat()}] "
+        f"AND (primarytype:album OR primarytype:ep)"
+    )
     groups, offset = [], 0
     while True:
-        page = musicbrainz("release-group", artist=mbid, type="album|ep", inc="artist-credits",
-                           limit=100, offset=offset)
+        page = musicbrainz("release-group", query=query, limit=100, offset=offset)
         rows = page.get("release-groups", [])
         groups.extend(rows)
         offset += len(rows)
-        if not rows or offset >= page.get("release-group-count", 0):
+        if not rows or offset >= page.get("count", 0):
             return groups
 
 
 def pick(cands, start, end):
+    cand_by_mbid = {mbid: (mbid, kind, score, reason) for mbid, kind, score, reason in cands}
+    batches = [cands[i:i + MB_BATCH_SIZE] for i in range(0, len(cands), MB_BATCH_SIZE)]
     picks, seen = [], set()
-    for i, (mbid, kind, score, reason) in enumerate(cands, 1):
-        if i % 100 == 0:
-            print(f"  …{i}/{len(cands)} artists checked")
+    for b_idx, batch in enumerate(batches, 1):
+        if b_idx % 10 == 0 or b_idx == len(batches):
+            checked = min(b_idx * MB_BATCH_SIZE, len(cands))
+            print(f"  …{checked}/{len(cands)} artists checked ({b_idx}/{len(batches)} batches)")
+        mbids = [c[0] for c in batch]
         try:
-            groups = releases_by(mbid)
-        except Exception as e:  # one failing artist shouldn't stop the run
-            print(f"  releases: skipped {mbid}: {e}", file=sys.stderr)
+            groups = releases_for_batch(mbids, start, end)
+        except Exception as e:  # one failing batch shouldn't stop the run
+            print(f"  releases: skipped batch {b_idx}/{len(batches)}: {e}", file=sys.stderr)
             continue
         for g in groups:
             date = g.get("first-release-date", "")
@@ -234,11 +251,20 @@ def pick(cands, start, end):
                 continue
             if {s.lower() for s in g.get("secondary-types", [])} & SKIP_SECONDARY or g["id"] in seen:
                 continue
+            credits = [c for c in g.get("artist-credit", []) if isinstance(c, dict)]
+            matched = [
+                cand_by_mbid[c["artist"]["id"]]
+                for c in credits
+                if isinstance(c.get("artist"), dict) and c["artist"].get("id") in cand_by_mbid
+            ]
+            if not matched:
+                continue
+            # Prefer "yours" over "similar", then highest score
+            mbid, kind, score, reason = max(matched, key=lambda c: (c[1] == "yours", c[2]))
             seen.add(g["id"])
             picks.append({
                 "guid": g["id"], "kind": kind, "score": round(score, 4), "reason": reason,
-                "artist": "".join(c.get("name", "") + c.get("joinphrase", "")
-                                  for c in g.get("artist-credit", []) if isinstance(c, dict)),
+                "artist": "".join(c.get("name", "") + c.get("joinphrase", "") for c in credits),
                 "artist_mbid": mbid, "title": g["title"],
                 "type": " + ".join([g.get("primary-type") or "Album"] + g.get("secondary-types", [])),
                 "date": date,
@@ -306,7 +332,7 @@ def main():
     mbid_cache = load_json(STATE / "mbid_cache.json", {})
     cands = candidates(mine, similar, mbid_cache)
     save_json(STATE / "mbid_cache.json", mbid_cache)
-    print(f"  Checking {len(cands)} artists for releases {start} to {end} (about 1 a second)…")
+    print(f"  Checking {len(cands)} artists for releases {start} to {end} in batches of {MB_BATCH_SIZE}…")
     picks = pick(cands, start, end)
     print(f"  {len(picks)} recommended.")
 
