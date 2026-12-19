@@ -19367,5 +19367,265 @@
     "match": 0.18595
    }
   ]
+ },
+ "Thy Catafalque": {
+  "date": "2026-12-19",
+  "rows": [
+   {
+    "name": "Solefald",
+    "mbid": "3927ce7e-5840-462d-9dff-2858c1c901fe",
+    "match": 1.0
+   },
+   {
+    "name": "Sigh",
+    "mbid": "844bc028-d3c5-4656-a874-57232df54630",
+    "match": 0.876923
+   },
+   {
+    "name": "Manes",
+    "mbid": "4757fe0c-c612-4231-9c18-7c5f2df6cc1a",
+    "match": 0.734171
+   },
+   {
+    "name": "Arcturus",
+    "mbid": "20953548-6d06-4428-99a9-c284bfaa5514",
+    "match": 0.715774
+   },
+   {
+    "name": "Dødheimsgard",
+    "mbid": "fa6b8030-067f-4f80-8ba3-8585b9cb9cfd",
+    "match": 0.71213
+   },
+   {
+    "name": "A Forest of Stars",
+    "mbid": "62b79b6a-5ae8-4827-a457-812355684371",
+    "match": 0.710579
+   },
+   {
+    "name": "Ihsahn",
+    "mbid": "d0471ad5-6591-477c-8790-efdce698d3b6",
+    "match": 0.666944
+   },
+   {
+    "name": "Vulture Industries",
+    "mbid": "7a9e07cd-33bf-44b6-9479-884561fcc97a",
+    "match": 0.643278
+   },
+   {
+    "name": "Sólstafir",
+    "mbid": "5f976464-4a48-4c0e-aee4-bb70afaf7a8b",
+    "match": 0.609979
+   },
+   {
+    "name": "Wayfarer",
+    "mbid": "424cdcfb-73c7-4e70-a88f-6a7d349bf7dd",
+    "match": 0.592628
+   },
+   {
+    "name": "Blut aus Nord",
+    "mbid": "c21db200-1f7c-4c23-b518-cf7fac6b8e85",
+    "match": 0.56563
+   },
+   {
+    "name": "Enslaved",
+    "mbid": "29bb04d6-5602-464c-8577-f55a27511b27",
+    "match": 0.561921
+   },
+   {
+    "name": "Borknagar",
+    "mbid": "8df2629f-8ae9-4687-9207-4cf3c22cc763",
+    "match": 0.555296
+   },
+   {
+    "name": "Ulver",
+    "mbid": "7d209631-ccb8-4a87-8516-64abe4c22dba",
+    "match": 0.524857
+   },
+   {
+    "name": "In the Woods...",
+    "mbid": "",
+    "match": 0.50849
+   },
+   {
+    "name": "Schammasch",
+    "mbid": "8e255a78-a087-44ba-b861-3bf0eaaee62c",
+    "match": 0.484759
+   },
+   {
+    "name": "Kaatayra",
+    "mbid": "998879e0-7bdc-41f6-8aa6-1d93f8475558",
+    "match": 0.459574
+   },
+   {
+    "name": "Sear Bliss",
+    "mbid": "839b029c-e20e-4ebd-997f-9696c3d63a9a",
+    "match": 0.447946
+   },
+   {
+    "name": "Dreadnought",
+    "mbid": "b98fabc1-6077-4dda-a566-c45e2571f631",
+    "match": 0.432523
+   },
+   {
+    "name": "Zeal & Ardor",
+    "mbid": "5e90193b-5183-406b-9f3a-b66bb66daccb",
+    "match": 0.418965
+   },
+   {
+    "name": "Oranssi Pazuzu",
+    "mbid": "e9d2cdf6-d485-4074-9a53-9990c9a4d8b1",
+    "match": 0.413104
+   },
+   {
+    "name": "Ved Buens Ende",
+    "mbid": "e11c6f03-0bcd-44ca-b4fb-9446fdf08af5",
+    "match": 0.395449
+   },
+   {
+    "name": "Imperial Triumphant",
+    "mbid": "d475788f-837d-4f96-9eec-2f5e32d7d163",
+    "match": 0.39068
+   },
+   {
+    "name": "Veilburner",
+    "mbid": "fd6d32d2-8323-4b3b-bc2e-f11034d384da",
+    "match": 0.389023
+   },
+   {
+    "name": "Cursebinder",
+    "mbid": "01993b23-4a7c-4bad-9aa2-82362aeaed02",
+    "match": 0.380475
+   }
+  ]
+ },
+ "Sarah Brightman": {
+  "date": "2026-12-19",
+  "rows": [
+   {
+    "name": "Emma Shapplin",
+    "mbid": "3833f2ca-9a93-4bbc-9759-e402d3945dd5",
+    "match": 1.0
+   },
+   {
+    "name": "Katherine Jenkins",
+    "mbid": "864f4d00-ce12-400d-8942-9af0ca4b1c94",
+    "match": 0.71768
+   },
+   {
+    "name": "Josh Groban",
+    "mbid": "12be5b16-915f-44bc-978a-8ddfab235b79",
+    "match": 0.682373
+   },
+   {
+    "name": "Céline Dion",
+    "mbid": "847e8a0c-cc20-4213-9e16-975515c2a926",
+    "match": 0.462406
+   },
+   {
+    "name": "Hayley Westenra",
+    "mbid": "4a30a21f-268b-4c2f-a4d8-a2f453032457",
+    "match": 0.44468
+   },
+   {
+    "name": "Gregorian",
+    "mbid": "18a0d72d-0be0-4196-a340-035163bfae1c",
+    "match": 0.424128
+   },
+   {
+    "name": "Andrea Bocelli",
+    "mbid": "c5a0a216-c33c-42dc-92b8-4b60236f8dad",
+    "match": 0.419337
+   },
+   {
+    "name": "Il Divo",
+    "mbid": "e555f0c3-0a83-4c57-8a67-e657aac27ace",
+    "match": 0.400067
+   },
+   {
+    "name": "Enya",
+    "mbid": "4967c0a1-b9f3-465e-8440-4598fd9fc33c",
+    "match": 0.363056
+   },
+   {
+    "name": "Natalie Imbruglia",
+    "mbid": "60530915-9371-4b16-bc31-5c4456317ae0",
+    "match": 0.355318
+   },
+   {
+    "name": "Yanni",
+    "mbid": "9a2afb1e-504c-443e-acff-6c40ce75b1a1",
+    "match": 0.346302
+   },
+   {
+    "name": "Loreena McKennitt",
+    "mbid": "c1e5344e-1bff-4727-9417-a4f55e41b5ff",
+    "match": 0.334286
+   },
+   {
+    "name": "Cher",
+    "mbid": "bfcc6d75-a6a5-4bc6-8282-47aec8531818",
+    "match": 0.299942
+   },
+   {
+    "name": "Lara Fabian",
+    "mbid": "7a1daf7f-b972-4808-bc03-2e1e3a79dce0",
+    "match": 0.297639
+   },
+   {
+    "name": "Charlotte Church",
+    "mbid": "ef59e206-221b-4bfd-97ab-49280137c479",
+    "match": 0.28784
+   },
+   {
+    "name": "Bette Midler",
+    "mbid": "ed333e8b-d18a-49fc-b361-4ec9731dfdba",
+    "match": 0.28497
+   },
+   {
+    "name": "Susan Boyle",
+    "mbid": "eefcf168-6b1b-46ec-9b75-f8a01161abb5",
+    "match": 0.282251
+   },
+   {
+    "name": "Vanessa-Mae",
+    "mbid": "",
+    "match": 0.276293
+   },
+   {
+    "name": "Celtic Woman",
+    "mbid": "4d483147-c871-48c4-8470-85e5a66381c5",
+    "match": 0.272607
+   },
+   {
+    "name": "Barbra Streisand",
+    "mbid": "56cd15a1-0d74-438b-8244-c96ffe1cae03",
+    "match": 0.24335
+   },
+   {
+    "name": "Jackie Evancho",
+    "mbid": "111fc571-075e-4b95-baed-dfa526fbca5d",
+    "match": 0.220103
+   },
+   {
+    "name": "Jessica Simpson",
+    "mbid": "fe37acd4-893c-4b2c-8ad2-7fd394280354",
+    "match": 0.208508
+   },
+   {
+    "name": "Dido",
+    "mbid": "d1353a0c-26fb-4318-a116-defde9c7c9ad",
+    "match": 0.205603
+   },
+   {
+    "name": "Sissel",
+    "mbid": "bb8352e9-bf92-4638-8b36-f5847179a9e7",
+    "match": 0.196983
+   },
+   {
+    "name": "Diana Krall",
+    "mbid": "67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98",
+    "match": 0.189582
+   }
+  ]
  }
 }

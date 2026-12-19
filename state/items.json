@@ -1,5 +1,29 @@
 [
  {
+  "guid": "b0010e9c-d5e8-4319-9472-4d937979d80f",
+  "kind": "yours",
+  "score": 12.7924,
+  "reason": "You've played Public Service Broadcasting 412 times (69 in the last 12 months)",
+  "artist": "Public Service Broadcasting",
+  "artist_mbid": "93834e82-3a0b-4ec2-a2e4-6eca0a497e6d",
+  "title": "Live at Alexandra Palace",
+  "type": "Album + Live",
+  "date": "2026-12-18",
+  "added": "2026-12-19T17:25:28.939736+00:00"
+ },
+ {
+  "guid": "e17a3adc-e4b0-4f68-9b1a-cb4eadfd775c",
+  "kind": "yours",
+  "score": 12.6474,
+  "reason": "You've played Olivia Rodrigo 236 times (69 in the last 12 months)",
+  "artist": "Olivia Rodrigo",
+  "artist_mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+  "title": "Live at Third Man Records",
+  "type": "Album + Live",
+  "date": "2026-12-18",
+  "added": "2026-12-19T17:25:28.939736+00:00"
+ },
+ {
   "guid": "85a94fb7-073e-47b7-bec6-165991f00202",
   "kind": "yours",
   "score": 13.0515,
@@ -22,6 +46,42 @@
   "type": "Album + Live",
   "date": "2026-12-11",
   "added": "2026-12-11T10:28:20.981722+00:00"
+ },
+ {
+  "guid": "653e632d-3da4-4c60-8e57-78df2234e06b",
+  "kind": "yours",
+  "score": 12.7723,
+  "reason": "You've played Sergeant Thunderhoof 327 times (88 in the last 12 months)",
+  "artist": "Sergeant Thunderhoof",
+  "artist_mbid": "339b406e-4907-4a0f-b84a-9bac08e0947a",
+  "title": "Hot Hits, Heavy Hooves",
+  "type": "Album",
+  "date": "2026-12-11",
+  "added": "2026-12-19T17:25:28.939736+00:00"
+ },
+ {
+  "guid": "012d5e5b-4825-4ada-aded-6a68918f3a07",
+  "kind": "yours",
+  "score": 12.738,
+  "reason": "You've played Tiger Moth Tales 252 times (98 in the last 12 months)",
+  "artist": "Tiger Moth Tales",
+  "artist_mbid": "b82b0f22-c47d-42d6-9672-f329b206ea89",
+  "title": "When Robins Appear",
+  "type": "EP",
+  "date": "2026-12-11",
+  "added": "2026-12-19T17:25:28.939736+00:00"
+ },
+ {
+  "guid": "a29ad7c6-1639-41ce-84b1-eb1ad1487df3",
+  "kind": "similar",
+  "score": 0.6691,
+  "reason": "Similar to Genesis, which you play a lot",
+  "artist": "Geoff Tate, Steve Hackett, Billy Sheehan, Geoff Downes, Ian Paice & Mel Collins",
+  "artist_mbid": "f4eb8346-052d-4a5c-8393-cba3aeadb4d9",
+  "title": "Shine On You Crazy Diamond (1–5)",
+  "type": "Album",
+  "date": "2026-12-11",
+  "added": "2026-12-19T17:25:28.939736+00:00"
  },
  {
   "guid": "1fece42c-1e19-44e9-a9a4-01e1d7eb3e21",
