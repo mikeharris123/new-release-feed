@@ -19627,5 +19627,135 @@
     "match": 0.189582
    }
   ]
+ },
+ "Eleine": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "name": "Xandria",
+    "mbid": "656a0800-3a2b-47ed-a3ff-1e2908fdd2ff",
+    "match": 1.0
+   },
+   {
+    "name": "Ad Infinitum",
+    "mbid": "f9cfdf4e-a437-42f0-a9ff-f6a598fa803d",
+    "match": 0.947133
+   },
+   {
+    "name": "Beyond the Black",
+    "mbid": "9f18016f-f0af-4a56-9e58-035c1916a8f3",
+    "match": 0.873796
+   },
+   {
+    "name": "Blackbriar",
+    "mbid": "737e886f-a1e4-49ac-a229-0ed5a72e5e45",
+    "match": 0.872875
+   },
+   {
+    "name": "Ignea",
+    "mbid": "5a28849b-7e11-4618-a921-ff37eb4a0001",
+    "match": 0.863868
+   },
+   {
+    "name": "Visions of Atlantis",
+    "mbid": "24ac23ce-93a2-4605-adb3-c59f1147a245",
+    "match": 0.84578
+   },
+   {
+    "name": "Nocturna",
+    "mbid": "75813c21-2c53-4ba8-8b78-28392bb7e973",
+    "match": 0.802211
+   },
+   {
+    "name": "Delain",
+    "mbid": "3b0e8f01-3fd9-4104-9532-1e4b526ce562",
+    "match": 0.794875
+   },
+   {
+    "name": "Moonlight Haze",
+    "mbid": "ba56f8f6-a7a4-43fd-b9e0-abaedb16357f",
+    "match": 0.771749
+   },
+   {
+    "name": "The Dark Side of the Moon",
+    "mbid": "593f5bdd-def9-474a-9131-dbd4e7f15e83",
+    "match": 0.757363
+   },
+   {
+    "name": "Exit Eden",
+    "mbid": "4867a1c7-32b8-402d-95f1-295349aa3ce7",
+    "match": 0.744964
+   },
+   {
+    "name": "Epica",
+    "mbid": "21985b14-1b0d-44fe-b357-310b29bba510",
+    "match": 0.625115
+   },
+   {
+    "name": "Dark Sarah",
+    "mbid": "6fdcb2f9-61b1-47fe-90b2-f5cfa0164b3e",
+    "match": 0.624342
+   },
+   {
+    "name": "Elysion",
+    "mbid": "98aa0066-0afb-4afc-b6c7-947e9145ea9a",
+    "match": 0.604488
+   },
+   {
+    "name": "Sirenia",
+    "mbid": "5fcd6db8-979c-42e3-99a6-fd8302f82a9d",
+    "match": 0.603465
+   },
+   {
+    "name": "Walk in Darkness",
+    "mbid": "dd632854-23cc-4c40-b8e6-216ad814e506",
+    "match": 0.594259
+   },
+   {
+    "name": "Elvellon",
+    "mbid": "6383add7-47ff-4e7e-9ba5-328e9b197b1e",
+    "match": 0.583443
+   },
+   {
+    "name": "The Dark Element",
+    "mbid": "1e3c690e-1701-4bbe-8aca-4d23e2dea069",
+    "match": 0.579446
+   },
+   {
+    "name": "Phantom Elite",
+    "mbid": "ccd87aa8-b7a9-4453-a5a2-4bd71e6ba3f7",
+    "match": 0.573186
+   },
+   {
+    "name": "Leaves' Eyes",
+    "mbid": "",
+    "match": 0.551712
+   },
+   {
+    "name": "Charlotte Wessels",
+    "mbid": "2105dbe1-1b52-4f48-8279-d4781a4ae637",
+    "match": 0.551101
+   },
+   {
+    "name": "Amberian Dawn",
+    "mbid": "466097fa-c858-4006-8140-d7f419d47ea2",
+    "match": 0.545465
+   },
+   {
+    "name": "ILLUMISHADE",
+    "mbid": "24241a76-75dc-4620-acef-acf2de41e706",
+    "match": 0.540804
+   },
+   {
+    "name": "Secret Rule",
+    "mbid": "e5ebe24a-2e46-41da-a4a0-8353b14b2267",
+    "match": 0.540786
+   },
+   {
+    "name": "Within Temptation",
+    "mbid": "eace2373-31c8-4aba-9a5c-7bce22dd140a",
+    "match": 0.539017
+   }
+  ]
  }
 }
